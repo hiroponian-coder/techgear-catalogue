@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import DemoBanner from "@/components/DemoBanner";
 import Link from "next/link";
 import { Wrench, Phone, ChevronRight, Briefcase } from "lucide-react";
 
@@ -103,6 +104,7 @@ export default function RootLayout({
           </div>
         </footer>
 
+        <DemoBanner />
       </body>
     </html>
   );

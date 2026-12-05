@@ -52,7 +52,7 @@ export default function ContactPage() {
                             </div>
                             <div className="flex items-center gap-3 text-sm text-slate-300">
                                 <Mail className="w-5 h-5 text-blue-400 flex-shrink-0" />
-                                info@techgear-solutions.demo
+                                info@example.com
                             </div>
                         </div>
 
