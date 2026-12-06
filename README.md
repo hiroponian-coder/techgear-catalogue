@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# techgear-catalogue: BtoB 製品カタログサイト（デモ）
 
-## Getting Started
+**架空のFA機器メーカー「TechGear Solutions」のカタログサイトです。実在の企業・製品とは関係ありません。** 画面の下には常に「デモサイト」の帯が出ます。
 
-First, run the development server:
+制作：ミハトWEB制作
+
+- 公開URL: https://techgear-catalogue.vercel.app/
+- 技術: Next.js 16（App Router）/ React 19 / TypeScript / Tailwind CSS 4
+- 内容: トップ、製品一覧（カテゴリーで絞り込み）、製品詳細、会社案内、お問い合わせ（画面のみ・送信はしません）の7ページ。製品データは `src/data/products.json`（架空の6製品）です。
+
+## 動かし方
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで http://localhost:3001 を開きます。公開用のビルドは `npm run build` です。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+製品を足すときは `src/data/products.json` に1件足します。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**English summary**
 
-## Learn More
+A demo B2B product catalogue site built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 4. The company and products are fictional; a "demo site" bar is always shown. It has a top page, a product list filtered by category, product detail pages, a company page and a contact page (UI only; the form does not send anything). Product data lives in a JSON file (`src/data/products.json`, 6 fictional products).
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Live demo: https://techgear-catalogue.vercel.app/
+- Run locally: `npm install` then `npm run dev` (http://localhost:3001)
